@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "622037404696",
+    "project_id": "trip-r-f91e2",
+    "storage_bucket": "trip-r-f91e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:622037404696:android:f6452ede22cfea6740c76d",
+        "android_client_info": {
+          "package_name": "com.example.trip_r"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQ_6qkieZZ_ST6W70sTJ4x3j3ogFJJ_sQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

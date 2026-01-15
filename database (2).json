@@ -1,0 +1,231 @@
+{
+  "Bookings": {
+    "3owC0I6vxIQIRvXxh6mC4ChE51t1": {
+      "-OiwTe8lUQIPA2sBUdp1": {
+        "bookingId": "-OiwTe8lUQIPA2sBUdp1",
+        "companyName": "United Airlines",
+        "from": "NewYork",
+        "passengers": 1,
+        "status": "Confirmed",
+        "time": "23:05",
+        "timestamp": 1768393712566,
+        "to": "LosAngles",
+        "totalPrice": 157.35
+      },
+      "-OiwapK921IOcfSYt1Ex": {
+        "bookingId": "-OiwapK921IOcfSYt1Ex",
+        "companyName": "Delta Airlines",
+        "from": "NewYork",
+        "passengers": 1,
+        "status": "Confirmed",
+        "time": "12:54",
+        "timestamp": 1768395855495,
+        "to": "LosAngles",
+        "totalPrice": 170.6
+      }
+    },
+    "nyMpAbMGI0QPI3HnMkvQuhmesL82": {
+      "-Oj-AbUQT_iz8EJ_kg1Z": {
+        "bookingId": "-Oj-AbUQT_iz8EJ_kg1Z",
+        "companyName": "Delta Airlines",
+        "from": "NewYork",
+        "passengers": 1,
+        "status": "Confirmed",
+        "time": "12:54",
+        "timestamp": 1768455829893,
+        "to": "LosAngles",
+        "totalPrice": 170.6
+      }
+    },
+    "u1tC3XnbpsZ2el6TbIQTUDm2bvy2": {
+      "-Oisb3Xw977ZA5GZSFAA": {
+        "bookingId": "-Oisb3Xw977ZA5GZSFAA",
+        "companyName": "Delta Airlines",
+        "from": "NewYork",
+        "passengers": 1,
+        "status": "Confirmed",
+        "time": "12:54",
+        "timestamp": 1768328808937,
+        "to": "LosAngles",
+        "totalPrice": 170.6
+      },
+      "-OisceUqIqQaPt4QccPO": {
+        "bookingId": "-OisceUqIqQaPt4QccPO",
+        "companyName": "Delta Airlines",
+        "from": "NewYork",
+        "passengers": 1,
+        "status": "Confirmed",
+        "time": "12:54",
+        "timestamp": 1768329226609,
+        "to": "LosAngles",
+        "totalPrice": 170.6
+      },
+      "-OisnM_vCryCwyb5d56b": {
+        "bookingId": "-OisnM_vCryCwyb5d56b",
+        "companyName": "Delta Airlines",
+        "from": "NewYork",
+        "passengers": 1,
+        "status": "Confirmed",
+        "time": "12:54",
+        "timestamp": 1768332032693,
+        "to": "LosAngles",
+        "totalPrice": 170.6
+      },
+      "-OiwIzOcMazi7no01NTb": {
+        "bookingId": "-OiwIzOcMazi7no01NTb",
+        "companyName": "American Airlines",
+        "from": "NewYork",
+        "passengers": 1,
+        "status": "Confirmed",
+        "time": "18:20",
+        "timestamp": 1768390915971,
+        "to": "LosAngles",
+        "totalPrice": 169.1
+      }
+    }
+  },
+  "Locations": [
+    {
+      "Id": 0,
+      "Name": "LosAngles"
+    },
+    {
+      "Id": 1,
+      "Name": "NewYork"
+    },
+    {
+      "Id": 2,
+      "Name": "San Francisco"
+    },
+    {
+      "Id": 3,
+      "Name": "Washington, D.C"
+    },
+    {
+      "Id": 4,
+      "Name": "Boston"
+    },
+    {
+      "Id": 5,
+      "Name": "Philadelphia"
+    },
+    {
+      "Id": 6,
+      "Name": "Chicago"
+    },
+    {
+      "Id": 7,
+      "Name": "Las Vegas"
+    },
+    {
+      "Id": 8,
+      "Name": "Miami"
+    },
+    {
+      "Id": 9,
+      "Name": "Seattle"
+    }
+  ],
+  "RecommendedPlace": [
+    {
+      "picUrl": "https://res.cloudinary.com/dvhjofmlg/image/upload/v1768392805/Griffith_Observatory1_r57b7o.jpg",
+      "title": "Griffit Observatory"
+    },
+    {
+      "picUrl": "https://res.cloudinary.com/dvhjofmlg/image/upload/v1768392014/Hudson_Valley_gjjqgg.webp",
+      "title": "Hudson Vally"
+    },
+    {
+      "picUrl": "https://res.cloudinary.com/dvhjofmlg/image/upload/v1768392014/Getty_Musium_j7argl.jpg",
+      "title": "Getty Musium"
+    },
+    {
+      "picUrl": "https://res.cloudinary.com/dvhjofmlg/image/upload/v1768392014/Disneyland_pg7p2z.jpg",
+      "title": "Disney Land"
+    },
+    {
+      "picUrl": "https://res.cloudinary.com/dvhjofmlg/image/upload/v1768392014/Capitol_Building_kndlcg.webp",
+      "title": "Capitol Building"
+    }
+  ],
+  "Trips": [
+    {
+      "arriveTime": "2h 45m",
+      "companyLogo": "https://res.cloudinary.com/dkikc5ywq/image/upload/v1747375671/DeltaAirline_f3t1du.png",
+      "companyName": "Delta Airlines",
+      "date": "24 aug,2024",
+      "from": "NewYork",
+      "fromShort": "JFK",
+      "price": 170.6,
+      "score": 4.5,
+      "time": "12:54",
+      "to": "LosAngles",
+      "toShort": "LAX"
+    },
+    {
+      "arriveTime": "2h 30m",
+      "companyLogo": "https://res.cloudinary.com/dkikc5ywq/image/upload/v1747375672/americalAirline_d07sk2.png",
+      "companyName": "American Airlines",
+      "date": "24 aug,2024",
+      "from": "NewYork",
+      "fromShort": "JFK",
+      "price": 169.1,
+      "score": 4.5,
+      "time": "18:20",
+      "to": "LosAngles",
+      "toShort": "LAX"
+    },
+    {
+      "arriveTime": "2h 45m",
+      "companyLogo": "https://res.cloudinary.com/dkikc5ywq/image/upload/v1747375672/southwestAirline_roiawd.png",
+      "companyName": "Southwest Airlines",
+      "date": "24 aug,2024",
+      "from": "NewYork",
+      "fromShort": "JFK",
+      "numberSeat": 91,
+      "price": 159.1,
+      "score": 4.5,
+      "time": "22:45",
+      "to": "LosAngles",
+      "toShort": "LAX"
+    },
+    {
+      "arriveTime": "2h 40m",
+      "companyLogo": "https://res.cloudinary.com/dkikc5ywq/image/upload/v1747375672/unitedAirline_agji5n.png",
+      "companyName": "United Airlines",
+      "date": "24 aug,2024",
+      "from": "NewYork",
+      "fromShort": "JFK",
+      "price": 157.35,
+      "score": 4.5,
+      "time": "23:05",
+      "to": "LosAngles",
+      "toShort": "LAX"
+    }
+  ],
+  "Users": {
+    "2Jnla0dDobNeZNGH4ItEDyveuRJ3": {
+      "email": "ridwana@gmail.com",
+      "gender": "Male",
+      "name": "Ridwan",
+      "phone": "01722067449"
+    },
+    "3owC0I6vxIQIRvXxh6mC4ChE51t1": {
+      "email": "alshahriar.as@gmail.com",
+      "gender": "Male",
+      "name": "AL SHAHRIAR",
+      "phone": "01581743258"
+    },
+    "aA8d4wmhPeeQUTqauHc1X2jHZ5w2": {
+      "email": "p@gmail.com",
+      "gender": "Male",
+      "name": "Partho 2",
+      "phone": "01312391353"
+    },
+    "u1tC3XnbpsZ2el6TbIQTUDm2bvy2": {
+      "gender": "Female",
+      "name": "Tisha",
+      "phone": ""
+    }
+  }
+}
